@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 2,
+  "versionName": "1.0.1",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "title": "Samay 1.0.0 is available",
-  "releaseNotes": "• Initial production release of Samay ESS\n• Contactless face attendance & GPS geofencing\n• Shift calendar & leave management",
+  "title": "Samay ESS 1.0.1 is available",
+  "releaseNotes": "• Shows exact server error messages on sign-in\n• Improved login keyboard handling\n• Added screen crash recovery and updated app name to Samay ESS",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.paramount.samay"
 }
