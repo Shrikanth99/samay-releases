@@ -3,7 +3,7 @@
   "versionName": "1.0.1",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "title": "Samay ESS 1.0.1 is available",
-  "releaseNotes": "• Shows exact server error messages on sign-in\n• Improved login keyboard handling\n• Added screen crash recovery and updated app name to Samay ESS",
+  "title": "Samay ESS Update Available",
+  "releaseNotes": "• Clearer sign-in error messages\n• Smoother login & stability fixes",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.paramount.samay"
 }
